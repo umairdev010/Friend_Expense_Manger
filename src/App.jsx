@@ -19,7 +19,7 @@ export const App = () => {
   // Handle welcome screen transition
   const handleGetStarted = useCallback(() => {
     setFadeOut(true);
-    // Wait for fade animation to complete before hiding welcome
+    
     setTimeout(() => {
       setShowWelcome(false);
       setFadeOut(false);
