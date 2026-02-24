@@ -2,11 +2,7 @@ import { useCallback, useEffect, useState } from '@lynx-js/react';
 import './App.css';
 
 // Sample data for the featured section
-const featuredItems = [
-  { id: 1, title: 'Mountain Escape', category: 'Nature', image: 'https://picsum.photos/id/1015/300/200' },
-  { id: 2, title: 'City Lights', category: 'Urban', image: 'https://picsum.photos/id/1043/300/200' },
-  { id: 3, title: 'Ocean Waves', category: 'Travel', image: 'https://picsum.photos/id/1011/300/200' },
-];
+
 
 export const App = () => {
   const [showWelcome, setShowWelcome] = useState(true);
